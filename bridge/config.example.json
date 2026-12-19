@@ -1,0 +1,4 @@
+{
+  "siteUrl": "https://YOUR-SITE.vercel.app",
+  "key": "THE-SAME-SECRET-YOU-SET-AS-INGEST_KEY-ON-VERCEL"
+}

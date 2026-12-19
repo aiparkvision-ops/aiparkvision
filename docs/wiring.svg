@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" width="1200" height="860" font-family="Arial,Helvetica,sans-serif">
+<rect width="1200" height="860" fill="#f6f8fb"/>
+<text x="600" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#17202e">Park-Vision wiring map (Arduino Uno)</text>
+<text x="600" y="66" text-anchor="middle" font-size="15" fill="#4a566b">Har sensor ka VCC -> 5V rail, GND -> GND rail. Neeche sirf SIGNAL taar dikhaye hain.</text>
+<rect x="450" y="110" width="300" height="520" rx="18" fill="#1f6fa8" stroke="#0e4570" stroke-width="3"/>
+<text x="600.0" y="150" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">ARDUINO UNO</text>
+<text x="600.0" y="174" text-anchor="middle" font-size="13" fill="#cfe6f7">USB cable se laptop</text>
+<rect x="446" y="156" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D2</text>
+<path d="M446 170 H 290" stroke="#e67e22" stroke-width="4" fill="none"/>
+<rect x="60" y="144" width="230" height="52" rx="10" fill="#fff" stroke="#e67e22" stroke-width="3"/>
+<text x="175" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Slot 7 IR</text>
+<text x="175" y="186" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D2</text>
+<rect x="446" y="221" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="241" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D3</text>
+<path d="M446 235 H 290" stroke="#e67e22" stroke-width="4" fill="none"/>
+<rect x="60" y="209" width="230" height="52" rx="10" fill="#fff" stroke="#e67e22" stroke-width="3"/>
+<text x="175" y="232" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Slot 8 IR</text>
+<text x="175" y="251" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D3</text>
+<rect x="446" y="286" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D4</text>
+<path d="M446 300 H 290" stroke="#e67e22" stroke-width="4" fill="none"/>
+<rect x="60" y="274" width="230" height="52" rx="10" fill="#fff" stroke="#e67e22" stroke-width="3"/>
+<text x="175" y="297" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Slot 9 IR</text>
+<text x="175" y="316" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D4</text>
+<rect x="446" y="351" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="371" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D5</text>
+<path d="M446 365 H 290" stroke="#e67e22" stroke-width="4" fill="none"/>
+<rect x="60" y="339" width="230" height="52" rx="10" fill="#fff" stroke="#e67e22" stroke-width="3"/>
+<text x="175" y="362" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Slot 10 IR</text>
+<text x="175" y="381" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D5</text>
+<rect x="446" y="416" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="436" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D6</text>
+<path d="M446 430 H 290" stroke="#8e44ad" stroke-width="4" fill="none"/>
+<rect x="60" y="404" width="230" height="52" rx="10" fill="#fff" stroke="#8e44ad" stroke-width="3"/>
+<text x="175" y="427" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Entry IR (bahar)</text>
+<text x="175" y="446" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D6</text>
+<rect x="446" y="481" width="64" height="28" rx="5" fill="#0e4570"/><text x="478" y="501" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D7</text>
+<path d="M446 495 H 290" stroke="#8e44ad" stroke-width="4" fill="none"/>
+<rect x="60" y="469" width="230" height="52" rx="10" fill="#fff" stroke="#8e44ad" stroke-width="3"/>
+<text x="175" y="492" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Exit IR (andar)</text>
+<text x="175" y="511" text-anchor="middle" font-size="12.5" fill="#4a566b">sensor ka OUT pin -> D7</text>
+<rect x="690" y="216" width="64" height="28" rx="5" fill="#0e4570"/><text x="722" y="236" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">D9</text>
+<path d="M754 230 H 910" stroke="#27ae60" stroke-width="4" fill="none"/>
+<rect x="910" y="204" width="230" height="52" rx="10" fill="#fff" stroke="#27ae60" stroke-width="3"/>
+<text x="1025" y="227" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">Servo (barrier)</text>
+<text x="1025" y="246" text-anchor="middle" font-size="12.5" fill="#4a566b">signal (orange/yellow taar) -> D9</text>
+<rect x="690" y="336" width="64" height="28" rx="5" fill="#0e4570"/><text x="722" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">A4</text>
+<path d="M754 350 H 910" stroke="#2980b9" stroke-width="4" fill="none"/>
+<rect x="910" y="324" width="230" height="52" rx="10" fill="#fff" stroke="#2980b9" stroke-width="3"/>
+<text x="1025" y="347" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">LCD  SDA</text>
+<text x="1025" y="366" text-anchor="middle" font-size="12.5" fill="#4a566b">LCD ka SDA -> A4</text>
+<rect x="690" y="406" width="64" height="28" rx="5" fill="#0e4570"/><text x="722" y="426" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">A5</text>
+<path d="M754 420 H 910" stroke="#16a085" stroke-width="4" fill="none"/>
+<rect x="910" y="394" width="230" height="52" rx="10" fill="#fff" stroke="#16a085" stroke-width="3"/>
+<text x="1025" y="417" text-anchor="middle" font-size="16" font-weight="700" fill="#17202e">LCD  SCL</text>
+<text x="1025" y="436" text-anchor="middle" font-size="12.5" fill="#4a566b">LCD ka SCL -> A5</text>
+<rect x="510" y="560" width="180" height="28" rx="5" fill="#c0392b"/><text x="600.0" y="579" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5V  ->  ( + ) rail</text>
+<rect x="510" y="596" width="180" height="28" rx="5" fill="#222"/><text x="600.0" y="615" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">GND  ->  ( - ) rail</text>
+<rect x="520" y="690" width="160" height="90" rx="10" fill="#fff" stroke="#17202e" stroke-width="3"/><text x="600" y="728" text-anchor="middle" font-size="18" font-weight="700" fill="#17202e">LAPTOP</text><text x="600" y="752" text-anchor="middle" font-size="12.5" fill="#4a566b">Node.js server + website</text>
+<path d="M600 630 V 690" stroke="#17202e" stroke-width="5" stroke-dasharray="10 6" fill="none"/><text x="612" y="665" font-size="13" fill="#17202e">USB</text>
+<rect x="60" y="560" width="330" height="230" rx="12" fill="#fff" stroke="#c9d3e0" stroke-width="2"/>
+<text x="80" y="590" font-size="16" font-weight="700" fill="#17202e">Power taar (sab ke liye)</text>
+<rect x="80" y="610" width="40" height="8" rx="4" fill="#c0392b"/><text x="132" y="620" font-size="14" fill="#17202e">LAAL taar: har VCC -> 5V rail</text>
+<rect x="80" y="640" width="40" height="8" rx="4" fill="#222"/><text x="132" y="650" font-size="14" fill="#17202e">KALA taar: har GND -> GND rail</text>
+<text x="80" y="690" font-size="13.5" fill="#4a566b">VCC/GND wale 8 device: 6 IR sensor, servo, LCD</text>
+<text x="80" y="712" font-size="13.5" fill="#4a566b">Pehle Arduino ke 5V aur GND se breadboard ki</text>
+<text x="80" y="732" font-size="13.5" fill="#4a566b">+ aur - lines banao, phir sab yahin se lo.</text>
+<text x="80" y="765" font-size="13.5" font-weight="700" fill="#c0392b">Wiring karte time USB nikala hua rakho!</text>
+<rect x="910" y="520" width="230" height="90" rx="10" fill="#fff" stroke="#c9d3e0" stroke-width="2"/><text x="1025" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#17202e">Servo ke 3 taar</text><text x="1025" y="570" text-anchor="middle" font-size="12.5" fill="#4a566b">Brown/Kala = GND, Laal = 5V</text><text x="1025" y="590" text-anchor="middle" font-size="12.5" fill="#4a566b">Orange/Peela = D9</text>
+</svg>

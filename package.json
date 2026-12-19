@@ -1,0 +1,7 @@
+{
+  "name": "park-vision-vercel",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Park-Vision on Vercel: website + API (data in Upstash Redis). The Arduino laptop bridge lives in /bridge.",
+  "engines": { "node": ">=18" }
+}

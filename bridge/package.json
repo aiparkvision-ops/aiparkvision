@@ -1,0 +1,9 @@
+{
+  "name": "park-vision-bridge",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Laptop bridge: reads the Arduino over USB and sends the data to the Park-Vision website on Vercel.",
+  "scripts": { "start": "node bridge.js", "demo": "node bridge.js --demo" },
+  "dependencies": { "serialport": "^12.0.0" },
+  "engines": { "node": ">=18" }
+}
